@@ -14,7 +14,7 @@ This project is supported by the following awesome sponsors!
 Original project was licensed under GPL V2. With the inactivity of the current 
 maintainer kosmospredanie. This fork has been upgraded to GPL V3.
 
-Copyright (C) 2026  kosmospredanie, shyzus, Shinigaminai, efosmark, BlackDuck888, code-ascend
+Copyright (C) 2026  kosmospredanie, shyzus, Shinigaminai, efosmark, BlackDuck888, code-ascend, flokli
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -47,5 +47,6 @@ This is a fork of an [existing repository](https://github.com/kosmospredanie/gno
 ```
 git clone https://github.com/shyzus/gnome-shell-extension-screen-autorotate.git
 cd gnome-shell-extension-screen-autorotate
+glib-compile-schemas screen-rotate@shyzus.github.io/schemas/
 cp -r screen-rotate@shyzus.github.io ~/.local/share/gnome-shell/extensions
 ```
